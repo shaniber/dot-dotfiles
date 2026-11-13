@@ -12,4 +12,4 @@ fi
 filename=$(basename -- "$fullfilename")
 gifname="${filename%.*}.gif"
 
-ffmpeg -y -i "${fullfilename}" -f image2pipe -vcodec ppm - | convert -delay 2 -loop 0 -layers Optimize - gif:- | gifsicle -d 3 -O3 -o "${gifname}" 
+ffmpeg -i "${fullfilename}" -vf "fps=10,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse" -loop 0 "${gifname}"
