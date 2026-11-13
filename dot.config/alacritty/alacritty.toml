@@ -1,0 +1,20 @@
+[window]
+dimensions        = { columns = 88, lines = 32 }
+padding           = { x = 2, y = 2 }
+dynamic_padding   = true
+opacity           = 0.8
+blur              = true
+
+[scrolling]
+history           = 100000
+
+[font] 
+normal            = { family = "Monaco", style = "Regular" }
+bold              = { family = "Monaco", style = "Bold" }
+italic            = { family = "Monaco", style = "Italic" }
+bold_italic       = { family = "Monaco", style = "Bold Italic" }
+size              = 16.0
+
+[selection] 
+save_to_clipboard = true
+
