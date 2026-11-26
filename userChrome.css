@@ -103,7 +103,6 @@ menupopup:not(.in-menulist) > menuitem, menupopup:not(.in-menulist) > menu { pad
 /*** Proton Tabs Tweaks ***/
 
 /* Adjust tab corner shape, optionally remove space below tabs */
-
 #tabbrowser-tabs { --user-tab-rounding: .4em; }
 .tab-background { border-radius: var(--user-tab-rounding) var(--user-tab-rounding) 0 0 !important; /* Connected */ margin-block: 0 !important; /* Connected */ }
 #scrollbutton-up, #scrollbutton-down { border-top-width: 1px !important; border-bottom-width: 0 !important; }
@@ -119,11 +118,10 @@ menupopup:not(.in-menulist) > menuitem, menupopup:not(.in-menulist) > menu { pad
 [brighttext="true"] .tab-background:not([selected], [multiselected]) { background-color: #333; }
 
 /* Container color bar visibility */
-.tabbrowser-tab[usercontextid] > .tab-stack > .tab-background > .tab-context-line { margin: 0 max(calc(var(--user-tab-rounding) - 3px), 0px) !important; }
+.tabbrowser-tab[usercontextid] > .tab-stack > .tab-background > .tab-context-line { margin: 2px max(calc(var(--user-tab-rounding) - 3px), 0px) !important; }
 
 /* Override Normal Density height to Compact Density height only for tabs */
-
-#TabsToolbar, #tabbrowser-tabs { --tab-min-height: 29px !important; }
+/*#TabsToolbar, #tabbrowser-tabs { --tab-min-height: 29px !important; }*/
 
 /* [Connected Tabs] Set a max height based on min-height plus margin-block: 1px 0 */
 #TabsToolbar, #TabsToolbar > hbox, #TabsToolbar-customization-target, #tabbrowser-arrowscrollbox { max-height: calc(var(--tab-min-height) + 1px) !important; }
