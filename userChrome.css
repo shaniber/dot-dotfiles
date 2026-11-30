@@ -1,3 +1,4 @@
+/* Tabs should look like tabs, and connect to the page */
 .tab-background {
   border-radius: 10px 10px 0 0 !important;
   margin-bottom: -1px !important;
@@ -5,4 +6,9 @@
 
 .tabbrowser-tab:not([selected=true]):not([multiselected=true]) .tab-background {
   background-color: color-mix(in srgb, currentColor 5%, transparent);
+}
+
+/* Bookmarks are squares, not bubbles. */
+.bookmark-item {
+  border-radius: 0 !important;
 }
